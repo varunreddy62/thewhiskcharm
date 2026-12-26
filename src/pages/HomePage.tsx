@@ -135,7 +135,7 @@ export default function App() {
       </section>
       <section className="story section" id="story"><div className="flowerBig">❀</div><div className="eyebrow">A NOTE FROM OUR LITTLE KITCHEN</div><h2>Not just cake.<br /><em>A little love, layered.</em></h2><p>We believe the best celebrations are personal. Every cake is made in small batches, with thoughtful details and a generous amount of heart.</p><span>With love, your baker ♡</span></section>
     </main>
-    <footer className="footer"><div className="footerLogo">The Whisk <i>Charm</i> Cake</div><div><b>LET'S MAKE SOMETHING SWEET</b><p>Hyderabad, Telangana</p><p>Instagram · Telegram · hello@mais​​ondecake.in</p></div><div><b>GOOD TO KNOW</b><p>Made to order · 48-hour notice recommended</p><p>Delivery availability confirmed by the bakery</p></div><small>© 2026 MAISON DE CAKE · PROTOTYPE</small></footer>
+    <footer className="footer"><div className="footerLogo">The Whisk <i>Charm</i> Cake</div><div><b>LET'S MAKE SOMETHING SWEET</b><p>Hyderabad, Telangana</p><p>Instagram · Telegram · hello@thewhiskcharm.in</p></div><div><b>GOOD TO KNOW</b><p>Made to order · 48-hour notice recommended</p><p>Delivery availability confirmed by the bakery</p></div><small>© 2026 The Whisk Charm CAKE · PROTOTYPE</small></footer>
 
     <AnimatePresence>
       {drawer && <><motion.div className="scrim" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setDrawer(null)} />
