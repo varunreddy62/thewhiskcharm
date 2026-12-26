@@ -18,7 +18,7 @@ export type Product = {
   tag?: string;
 };
 
-export async function submitOrder(payload: unknown) {
+export async function submitOrder(payload: Record<string, unknown>) {
   if (!supabase) throw new Error("Supabase is not configured. Add your project URL and anon key to .env.");
   const { data, error } = await supabase.functions.invoke("create-order", { body: payload });
   if (error) throw new Error(error.message || "Could not submit order.");
@@ -26,7 +26,7 @@ export async function submitOrder(payload: unknown) {
   return data;
 }
 
-export async function submitCustomRequest(payload: unknown) {
+export async function submitCustomRequest(payload: Record<string, unknown>) {
   if (!supabase) throw new Error("Supabase is not configured. Add your project URL and anon key to .env.");
   const { data, error } = await supabase.functions.invoke("create-custom-request", { body: payload });
   if (error) throw new Error(error.message || "Could not submit enquiry.");

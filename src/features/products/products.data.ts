@@ -1,4 +1,4 @@
-import type { Product } from "../lib/supabase";
+import type { Product } from "../../lib/supabase";
 
 export const products: Product[] = [
   { id: "berry-blush", name: "Berry Blush", description: "Vanilla · Berries · Cloud cream", price_paise: 149900, category: "floral", tag: "BESTSELLER", image_url: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=85" },
